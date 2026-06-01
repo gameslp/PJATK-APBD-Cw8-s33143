@@ -1,0 +1,6 @@
+@PJATK_APBD_Cw8_s33143_HostAddress = http://localhost:5259
+
+GET {{PJATK_APBD_Cw8_s33143_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
